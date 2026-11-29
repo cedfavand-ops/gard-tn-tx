@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-28T16:39Z",
+ "updated": "2026-11-29T16:51Z",
  "res": 150,
- "n_days": 26,
+ "n_days": 27,
  "params": {
   "AMP_LST_TO_AIR": 1.0,
   "LAPSE_TN": -0.0065,
@@ -12,22 +12,22 @@
  },
  "tn": {
   "status": "rejeté (pas d'amélioration sur les jours de validation)",
-  "n": 547,
-  "mae_old": 1.177,
-  "mae_new": 1.193,
-  "n_train": 365,
+  "n": 573,
+  "mae_old": 1.187,
+  "mae_new": 1.219,
+  "n_train": 391,
   "n_test": 182,
-  "gain": -0.014,
-  "cas_ecostress": 120,
-  "cas_mistral": 13
+  "gain": -0.027,
+  "cas_ecostress": 136,
+  "cas_mistral": 16
  },
  "tx": {
   "status": "rejeté (pas d'amélioration sur les jours de validation)",
-  "n": 676,
-  "mae_old": 1.528,
-  "mae_new": 1.526,
+  "n": 702,
+  "mae_old": 1.48,
+  "mae_new": 1.478,
   "n_train": 468,
-  "n_test": 208,
+  "n_test": 234,
   "gain": 0.001
  },
  "applied_to_maps": false
