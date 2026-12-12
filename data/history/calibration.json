@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-11T16:32Z",
+ "updated": "2026-12-12T15:44Z",
  "res": 150,
- "n_days": 39,
+ "n_days": 40,
  "params": {
-  "AMP_LST_TO_AIR": 0.97796,
+  "AMP_LST_TO_AIR": 0.99043,
   "LAPSE_TN": -0.003,
   "LAPSE_TX": -0.007,
-  "MISTRAL_BIAS_K": 0.64765,
-  "INV_DZ_GAIN": 0.05752,
+  "MISTRAL_BIAS_K": 0.52388,
+  "INV_DZ_GAIN": 0.05833,
   "AMP_HIGH_ALT": 1.2
  },
  "tn": {
   "status": "accepté",
-  "n": 885,
-  "mae_old": 1.761,
-  "mae_new": 1.634,
-  "n_train": 599,
+  "n": 911,
+  "mae_old": 1.782,
+  "mae_new": 1.66,
+  "n_train": 625,
   "n_test": 286,
-  "gain": 0.072,
-  "cas_ecostress": 320,
-  "cas_mistral": 26
+  "gain": 0.068,
+  "cas_ecostress": 331,
+  "cas_mistral": 29
  },
  "tx": {
   "status": "rejeté (pas d'amélioration sur les jours de validation)",
-  "n": 1014,
-  "mae_old": 1.299,
-  "mae_new": 1.299,
-  "n_train": 702,
+  "n": 1040,
+  "mae_old": 1.342,
+  "mae_new": 1.342,
+  "n_train": 728,
   "n_test": 312,
   "gain": 0.0
  },
