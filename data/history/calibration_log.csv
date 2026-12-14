@@ -41,3 +41,4 @@ date,n_days,AMP_LST_TO_AIR,LAPSE_TN,LAPSE_TX,MISTRAL_BIAS_K,INV_DZ_GAIN,AMP_HIGH
 2026-12-11T16:32Z,39,0.97796,-0.003,-0.007,0.64765,0.05752,1.2,accepté,rejeté (pas d'amélioration sur les jours de validation)
 2026-12-12T15:44Z,40,0.99043,-0.003,-0.007,0.52388,0.05833,1.2,accepté,rejeté (pas d'amélioration sur les jours de validation)
 2026-12-13T16:14Z,41,0.99341,-0.003,-0.007,0.53762,0.05833,1.2,accepté,rejeté (pas d'amélioration sur les jours de validation)
+2026-12-14T05:26Z,41,0.99341,-0.003,-0.007,0.53762,0.05833,1.2,accepté,rejeté (pas d'amélioration sur les jours de validation)
